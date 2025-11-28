@@ -1,0 +1,67 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #2c3e50;
+}
+
+.bio {
+  background: #f0f7ff;
+  padding: 2rem;
+  border-left: 4px solid #0070f3;
+  margin-bottom: 3rem;
+  border-radius: 5px;
+}
+
+.bio p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+.experience,
+.education {
+  margin-bottom: 3rem;
+}
+
+.experience h2,
+.education h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  border-bottom: 2px solid #0070f3;
+  padding-bottom: 0.5rem;
+}
+
+.experienceItem,
+.eduItem {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.experienceItem h3,
+.eduItem h3 {
+  color: #0070f3;
+  margin-bottom: 0.5rem;
+}
+
+.company,
+.school {
+  color: #666;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .container h1 {
+    font-size: 1.8rem;
+  }
+}
